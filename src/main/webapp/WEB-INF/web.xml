@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+                             http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <!-- ============== AUTH ================= -->
+    <servlet>
+        <servlet-name>AuthServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.AuthServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthServlet</servlet-name>
+        <url-pattern>/auth</url-pattern>
+    </servlet-mapping>
+
+    <!-- ============== ADMIN ================= -->
+    <servlet>
+        <servlet-name>ImmeubleServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.ImmeubleServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ImmeubleServlet</servlet-name>
+        <url-pattern>/immeuble/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UtilisateurServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.UtilisateurServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UtilisateurServlet</servlet-name>
+        <url-pattern>/admin/utilisateurs/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>PaiementServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.PaiementServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PaiementServlet</servlet-name>
+        <url-pattern>/admin/paiements/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UniteLocationServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.UniteLocationServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UniteLocationServlet</servlet-name>
+        <url-pattern>/admin/unites/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DashboardServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.DashboardServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DashboardServlet</servlet-name>
+        <url-pattern>/admin/dashboard</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ============== LOCATAIRE ================= -->
+    <servlet>
+        <servlet-name>ContratLocataireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_locataire.ContratLocataireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ContratLocataireServlet</servlet-name>
+        <url-pattern>/locataire/contrats/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LocationLocataireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_locataire.LocationLocataireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LocationLocataireServlet</servlet-name>
+        <url-pattern>/locataire/locations/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>OffreLocataireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_locataire.OffreLocataireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>OffreLocataireServlet</servlet-name>
+        <url-pattern>/locataire/offres/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>PaiementLocataireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_locataire.PaiementLocataireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PaiementLocataireServlet</servlet-name>
+        <url-pattern>/locataire/paiements/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ProfilLocataireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_locataire.ProfilLocataireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProfilLocataireServlet</servlet-name>
+        <url-pattern>/locataire/profil/*</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ============== PROPRIETAIRE ================= -->
+    <servlet>
+        <servlet-name>ImmeubleProprietaireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_proprietaire.ImmeubleProprietaireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ImmeubleProprietaireServlet</servlet-name>
+        <url-pattern>/proprietaire/immeubles/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UniteProprietaireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_proprietaire.UniteProprietaireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UniteProprietaireServlet</servlet-name>
+        <url-pattern>/proprietaire/unites/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LocationProprietaireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_proprietaire.LocationProprietaireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LocationProprietaireServlet</servlet-name>
+        <url-pattern>/proprietaire/locations/*</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LocataireProprietaireServlet</servlet-name>
+        <servlet-class>com.gestionimmo.exam_jee.web.page_proprietaire.LocataireProprietaireServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LocataireProprietaireServlet</servlet-name>
+        <url-pattern>/proprietaire/locataires/*</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ============== INDEX ================= -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
